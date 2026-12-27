@@ -4,7 +4,7 @@
   "authorization": "Authorised Dealer for SAMSUNG ELECTRONICS INDIA PVT LTD",
   "managingDirector": "Uradi Ravinder",
   "primaryMobile": "+91 93471 67456",
-  "whatsappUrl": "https://wa.me/919347167456",
+  "whatsappUrl": "https://api.whatsapp.com/send/?phone=919347167456&text&type=phone_number&app_absent=0",
   "whatsappNumber": "919347167456",
   "storeContacts": [
     "8885297666",

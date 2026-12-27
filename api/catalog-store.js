@@ -180,10 +180,19 @@ function computeVerifiedOrder(rawItems) {
   };
 }
 
+function buildWhatsappUrl(message) {
+  const phone = showroomCache.whatsappNumber || '919347167456';
+  if (message) {
+    return `https://api.whatsapp.com/send/?phone=${phone}&text=${encodeURIComponent(message)}&type=phone_number&app_absent=0`;
+  }
+  return `https://api.whatsapp.com/send/?phone=${phone}&text&type=phone_number&app_absent=0`;
+}
+
 module.exports = {
   ROOT_DIR,
   showroomCache,
   formatINR,
+  buildWhatsappUrl,
   normalizeIndianMobile,
   isValidIndianMobile,
   setCorsHeaders,

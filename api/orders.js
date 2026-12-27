@@ -7,7 +7,7 @@ const {
   readRecords,
   appendRecord,
   makeRefId,
-  showroomCache
+  buildWhatsappUrl
 } = require('./catalog-store');
 
 module.exports = async function handler(req, res) {
@@ -72,7 +72,7 @@ module.exports = async function handler(req, res) {
       subtotal: record.subtotal,
       formattedSubtotal: record.formattedSubtotal,
       estimatedMonthlyEmi: record.estimatedMonthlyEmi,
-      whatsappUrl: `${showroomCache.whatsappUrl}?text=${encodeURIComponent(lines.join('\n'))}`,
+      whatsappUrl: buildWhatsappUrl(lines.join('\n')),
       createdAt: record.createdAt
     });
   } catch (err) {

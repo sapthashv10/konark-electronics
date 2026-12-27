@@ -101,7 +101,8 @@ test('POST /api/inquiries validates input, masks PII on GET, and generates refer
   const goodJson = await goodRes.json();
   assert.equal(goodJson.ok, true);
   assert.match(goodJson.referenceId, /^KE-INQ-/);
-  assert.ok(goodJson.whatsappUrl.startsWith('https://wa.me/919347167456'));
+  assert.ok(goodJson.whatsappUrl.startsWith('https://api.whatsapp.com/send/?phone=919347167456&text='));
+  assert.ok(goodJson.whatsappUrl.endsWith('&type=phone_number&app_absent=0'));
 
   const listRes = await fetch(`${baseUrl}/api/inquiries`);
   const listJson = await listRes.json();
@@ -132,6 +133,8 @@ test('POST /api/orders calculates authoritative INR subtotal and WhatsApp quote'
   assert.equal(orderJson.subtotal, 279998);
   assert.equal(orderJson.formattedSubtotal, '₹2,79,998');
   assert.match(orderJson.orderId, /^KE-ORD-/);
+  assert.ok(orderJson.whatsappUrl.startsWith('https://api.whatsapp.com/send/?phone=919347167456&text='));
+  assert.ok(orderJson.whatsappUrl.endsWith('&type=phone_number&app_absent=0'));
   assert.ok(orderJson.whatsappUrl.includes('2%2C79%2C998'));
 });
 
