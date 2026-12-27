@@ -1,0 +1,378 @@
+[
+  {
+    "id": "galaxy-s26-ultra",
+    "name": "Galaxy S26 Ultra",
+    "category": "Smartphones",
+    "badge": "Flagship 2026",
+    "isDarkStage": true,
+    "isDeal": true,
+    "image": "./images/products/galaxy-s26-ultra.webp",
+    "gallery": [
+      "./images/products/galaxy-s26-ultra.webp",
+      "./images/products/galaxy-s26-ultra-detail.webp"
+    ],
+    "summary": "Titanium craftsmanship, Galaxy AI, 200MP Quad Telephoto & built-in S Pen.",
+    "price": 129999,
+    "mrp": 139999,
+    "variants": [
+      { "label": "256 GB · Titanium Black", "price": 129999, "mrp": 139999 },
+      { "label": "512 GB · Titanium Gray", "price": 139999, "mrp": 149999 },
+      { "label": "1 TB · Titanium Amber", "price": 159999, "mrp": 169999 }
+    ],
+    "specs": {
+      "display": "6.9\" QHD+ Dynamic AMOLED 2X (120Hz)",
+      "processor": "Snapdragon Elite for Galaxy · Galaxy AI",
+      "feature": "200MP Quad Telephoto + Built-in S Pen",
+      "warranty": "1 Year Official Samsung India Warranty",
+      "box": "Galaxy S26 Ultra, S Pen, USB-C Cable, Ejection Pin"
+    }
+  },
+  {
+    "id": "galaxy-z-fold7",
+    "name": "Galaxy Z Fold7",
+    "category": "Smartphones",
+    "badge": "Galaxy AI",
+    "isDarkStage": true,
+    "isDeal": false,
+    "image": "./images/products/galaxy-z-fold7.webp",
+    "gallery": [
+      "./images/products/galaxy-z-fold7.webp",
+      "./images/products/galaxy-z-fold7-detail.webp"
+    ],
+    "summary": "Ultra-thin Armor Aluminum foldable with 7.6\" Canvas Display & Galaxy AI.",
+    "price": 164999,
+    "mrp": 174999,
+    "variants": [
+      { "label": "256 GB · Crafted Black", "price": 164999, "mrp": 174999 },
+      { "label": "512 GB · Silver Shadow", "price": 176999, "mrp": 186999 }
+    ],
+    "specs": {
+      "display": "7.6\" Main + 6.3\" Cover Dynamic AMOLED 2X",
+      "processor": "Snapdragon Flagship Octa-Core · 12GB RAM",
+      "feature": "Dual FlexHinge · Multi-Window Galaxy AI",
+      "warranty": "1 Year Official Samsung India Warranty",
+      "box": "Galaxy Z Fold7, USB-C Data Cable, Ejection Pin"
+    }
+  },
+  {
+    "id": "galaxy-z-flip7",
+    "name": "Galaxy Z Flip7",
+    "category": "Smartphones",
+    "badge": "New Arrival",
+    "isDarkStage": false,
+    "isDeal": true,
+    "image": "./images/products/galaxy-z-flip7.webp",
+    "gallery": [
+      "./images/products/galaxy-z-flip7.webp",
+      "./images/products/galaxy-z-flip7-detail.webp"
+    ],
+    "summary": "Pocketable FlexWindow foldable with 50MP AI FlexCam & all-day battery.",
+    "price": 109999,
+    "mrp": 119999,
+    "variants": [
+      { "label": "256 GB · Silver Shadow", "price": 109999, "mrp": 119999 },
+      { "label": "512 GB · Blue Mist", "price": 119999, "mrp": 129999 }
+    ],
+    "specs": {
+      "display": "6.7\" FHD+ Dynamic AMOLED 2X + 3.4\" FlexWindow",
+      "processor": "Snapdragon Flagship Octa-Core · 12GB RAM",
+      "feature": "50MP FlexCam Auto Zoom · IP48 Armor Aluminum",
+      "warranty": "1 Year Official Samsung India Warranty",
+      "box": "Galaxy Z Flip7, USB-C Cable, Ejection Pin"
+    }
+  },
+  {
+    "id": "galaxy-a56-5g",
+    "name": "Galaxy A56 5G",
+    "category": "Smartphones",
+    "badge": "Bestseller",
+    "isDarkStage": false,
+    "isDeal": true,
+    "image": "./images/products/galaxy-a56-5g.webp",
+    "gallery": [
+      "./images/products/galaxy-a56-5g.webp",
+      "./images/products/galaxy-a56-5g-detail.webp"
+    ],
+    "summary": "50MP OIS Nightography, IP67 Water Resistance & 6 Years OS Upgrades.",
+    "price": 38999,
+    "mrp": 42999,
+    "variants": [
+      { "label": "128 GB · Awesome Iceblue", "price": 38999, "mrp": 42999 },
+      { "label": "256 GB · Awesome Graphite", "price": 41999, "mrp": 45999 }
+    ],
+    "specs": {
+      "display": "6.7\" FHD+ Super AMOLED 120Hz Vision Booster",
+      "processor": "Exynos 5G Octa-Core · 5000mAh 45W Fast Charge",
+      "feature": "50MP OIS Triple Camera · Gorilla Glass Victus+",
+      "warranty": "1 Year Official Samsung India Warranty",
+      "box": "Galaxy A56 5G, USB-C Cable, Quick Start Guide"
+    }
+  },
+  {
+    "id": "neo-qled-8k-qn990f",
+    "name": "Neo QLED 8K QN990F",
+    "category": "Television",
+    "badge": "8K Flagship",
+    "isDarkStage": true,
+    "isDeal": false,
+    "image": "./images/products/neo-qled-8k-qn990f.webp",
+    "gallery": [
+      "./images/products/neo-qled-8k-qn990f.webp",
+      "./images/products/neo-qled-8k-qn990f-detail.webp"
+    ],
+    "summary": "Infinity Air Design, NQ8 AI Gen3 Processor & 8K AI Upscaling Pro.",
+    "price": 449990,
+    "mrp": 499990,
+    "variants": [
+      { "label": "75-Inch (189 cm)", "price": 449990, "mrp": 499990 },
+      { "label": "85-Inch (216 cm)", "price": 629990, "mrp": 689990 }
+    ],
+    "specs": {
+      "display": "Real 8K Quantum Matrix Pro Mini LED (240Hz VRR)",
+      "processor": "NQ8 AI Gen3 Processor (512 Neural Networks)",
+      "feature": "Infinity Air Ultra-Thin Frame · Object Tracking Sound Pro",
+      "warranty": "2 Years Official Samsung Warranty (1+1 Yr)",
+      "box": "Neo QLED 8K TV, SolarCell Remote, Slim One Connect Box"
+    }
+  },
+  {
+    "id": "oled-s95f-65",
+    "name": "OLED S95F 4K Smart TV",
+    "category": "Television",
+    "badge": "Showroom Deal",
+    "isDarkStage": true,
+    "isDeal": true,
+    "image": "./images/products/oled-s95f-65.webp",
+    "gallery": [
+      "./images/products/oled-s95f-65.webp",
+      "./images/products/oled-s95f-65-detail.webp"
+    ],
+    "summary": "OLED Glare-Free panel, Pantone Validated Color & 165Hz Gaming Motion.",
+    "price": 234990,
+    "mrp": 279990,
+    "variants": [
+      { "label": "55-Inch (138 cm)", "price": 169990, "mrp": 204990 },
+      { "label": "65-Inch (163 cm)", "price": 234990, "mrp": 279990 },
+      { "label": "77-Inch (195 cm)", "price": 369990, "mrp": 429990 }
+    ],
+    "specs": {
+      "display": "4K OLED HDR Pro · Glare-Free Anti-Reflection",
+      "processor": "NQ4 AI Gen3 Processor · 70W 4.2.2ch Atmos",
+      "feature": "Infinite Black Contrast · 4x HDMI 2.1 Ports",
+      "warranty": "2 Years Official Samsung Warranty",
+      "box": "OLED S95F TV, SolarCell Remote, One Connect Cable"
+    }
+  },
+  {
+    "id": "hw-q990d-soundbar",
+    "name": "HW-Q990D Q-Series Soundbar",
+    "category": "Audio",
+    "badge": "Dolby Atmos",
+    "isDarkStage": true,
+    "isDeal": true,
+    "image": "./images/products/hw-q990d-soundbar.webp",
+    "gallery": [
+      "./images/products/hw-q990d-soundbar.webp",
+      "./images/products/hw-q990d-soundbar-detail.webp"
+    ],
+    "summary": "11.1.4ch Wireless True Dolby Atmos, Rear Speakers & Q-Symphony.",
+    "price": 89990,
+    "mrp": 119990,
+    "variants": [
+      { "label": "11.1.4 Ch · Titan Black", "price": 89990, "mrp": 119990 }
+    ],
+    "specs": {
+      "display": "656W Total Output · 22 Integrated Acoustic Drivers",
+      "processor": "SpaceFit Sound Pro & HDMI 2.1 4K/120Hz Passthrough",
+      "feature": "Wireless True Dolby Atmos + 8\" Active Subwoofer",
+      "warranty": "1 Year Official Samsung India Warranty",
+      "box": "Main Soundbar, Wireless Subwoofer, 2x Rear Speakers, Wall Kit"
+    }
+  },
+  {
+    "id": "galaxy-buds3-pro",
+    "name": "Galaxy Buds3 Pro",
+    "category": "Audio",
+    "badge": "Hi-Fi ANC",
+    "isDarkStage": true,
+    "isDeal": false,
+    "image": "./images/products/galaxy-buds3-pro.webp",
+    "gallery": [
+      "./images/products/galaxy-buds3-pro.webp",
+      "./images/products/galaxy-buds3-pro-detail.webp"
+    ],
+    "summary": "2-Way Planar Tweeter Hi-Fi Audio, Blade Lights & Adaptive Galaxy AI ANC.",
+    "price": 19999,
+    "mrp": 24999,
+    "variants": [
+      { "label": "Silver · Blade Edition", "price": 19999, "mrp": 24999 },
+      { "label": "White · Pearl Edition", "price": 19999, "mrp": 24999 }
+    ],
+    "specs": {
+      "display": "Dual Amplifier + Planar Tweeter (24-bit / 96kHz)",
+      "processor": "Adaptive EQ & AI Active Noise Cancellation",
+      "feature": "Blade Light Indicators · IP57 Water Resistance",
+      "warranty": "1 Year Official Samsung India Warranty",
+      "box": "Earbuds, Wireless Charging Case, Ear Tips, USB-C Cable"
+    }
+  },
+  {
+    "id": "galaxy-watch-ultra",
+    "name": "Galaxy Watch Ultra",
+    "category": "Wearables",
+    "badge": "Titanium",
+    "isDarkStage": false,
+    "isDeal": false,
+    "image": "./images/products/galaxy-watch-ultra.webp",
+    "gallery": [
+      "./images/products/galaxy-watch-ultra.webp",
+      "./images/products/galaxy-watch-ultra-detail.webp"
+    ],
+    "summary": "Grade 4 Titanium 47mm cushion design, Dual-Frequency GPS & 10ATM rugged durability.",
+    "price": 59999,
+    "mrp": 64999,
+    "variants": [
+      { "label": "47 mm LTE · Titanium Gray / Orange", "price": 59999, "mrp": 64999 },
+      { "label": "47 mm LTE · Titanium White", "price": 59999, "mrp": 64999 }
+    ],
+    "specs": {
+      "display": "1.5\" Sapphire Crystal Super AMOLED (3000 nits)",
+      "processor": "3nm Exynos W1000 5-Core · Galaxy AI Energy Score",
+      "feature": "10ATM / IP68 / MIL-STD-810H · 100-Hr Power Saving",
+      "warranty": "1 Year Official Samsung India Warranty",
+      "box": "Galaxy Watch Ultra, Marine Band, Fast Wireless Charger"
+    }
+  },
+  {
+    "id": "bespoke-family-hub",
+    "name": "Bespoke AI Family Hub 3.0",
+    "category": "Refrigerators",
+    "badge": "Bespoke AI",
+    "isDarkStage": false,
+    "isDeal": false,
+    "image": "./images/products/bespoke-family-hub.webp",
+    "gallery": [
+      "./images/products/bespoke-family-hub.webp",
+      "./images/products/bespoke-family-hub-detail.webp"
+    ],
+    "summary": "653L 4-Door French Door with 21.5\" Smart Screen, AI Vision Inside & Dual Ice.",
+    "price": 219990,
+    "mrp": 259000,
+    "variants": [
+      { "label": "653 L · Clean White & Charcoal", "price": 219990, "mrp": 259000 }
+    ],
+    "specs": {
+      "display": "653 L Capacity · 21.5\" Full HD Family Hub Touch Display",
+      "processor": "AI Inverter Compressor + SmartThings AI Energy Mode",
+      "feature": "AI Vision Inside Camera · Dual Auto Ice Maker",
+      "warranty": "1 Yr Comprehensive + 20 Yr Compressor Warranty",
+      "box": "Bespoke Refrigerator, Egg Tray, Ice Scoop, Installation Guide"
+    }
+  },
+  {
+    "id": "bespoke-side-by-side",
+    "name": "Bespoke Side-by-Side 653L",
+    "category": "Refrigerators",
+    "badge": "Showroom Deal",
+    "isDarkStage": false,
+    "isDeal": true,
+    "image": "./images/products/bespoke-side-by-side.webp",
+    "gallery": [
+      "./images/products/bespoke-side-by-side.webp",
+      "./images/products/bespoke-side-by-side-detail.webp"
+    ],
+    "summary": "SpaceMax Technology, Convertible 5-in-1 Modes & Twin Cooling Plus.",
+    "price": 104990,
+    "mrp": 129000,
+    "variants": [
+      { "label": "653 L · Satin Charcoal & White", "price": 104990, "mrp": 129000 }
+    ],
+    "specs": {
+      "display": "653 L Gross · Wi-Fi Enabled SmartThings Control",
+      "processor": "Digital Inverter · Convertible 5-in-1 Storage Modes",
+      "feature": "SpaceMax Thin Walls · Power Freeze & Power Cool",
+      "warranty": "1 Yr Comprehensive + 20 Yr Compressor Warranty",
+      "box": "Side-by-Side Refrigerator, Twist Ice Maker, User Manual"
+    }
+  },
+  {
+    "id": "ai-ecobubble-12kg",
+    "name": "Bespoke AI EcoBubble 12 kg",
+    "category": "Washing Machines",
+    "badge": "AI Wash",
+    "isDarkStage": false,
+    "isDeal": false,
+    "image": "./images/products/ai-ecobubble-12kg.webp",
+    "gallery": [
+      "./images/products/ai-ecobubble-12kg.webp",
+      "./images/products/ai-ecobubble-12kg-detail.webp"
+    ],
+    "summary": "AI Wash 5-Sensor Detection, AI Control Dial & Super Speed 39-Min Wash.",
+    "price": 49990,
+    "mrp": 59990,
+    "variants": [
+      { "label": "12 kg · Matte Black", "price": 49990, "mrp": 59990 },
+      { "label": "9 kg · Inox Silver", "price": 41990, "mrp": 49990 }
+    ],
+    "specs": {
+      "display": "12 kg Front Load · AI Control OLED Rotary Dial",
+      "processor": "Digital Inverter Motor · SmartThings AI Energy",
+      "feature": "AI EcoBubble + Hygiene Steam (99.9% Bacteria Removal)",
+      "warranty": "2 Yr Comprehensive + 20 Yr Motor Warranty",
+      "box": "Front Load Washer, Inlet Hose, Drain Support, Spanner"
+    }
+  },
+  {
+    "id": "windfree-ai-ac",
+    "name": "WindFree 1.5 Ton 5-Star AI AC",
+    "category": "Air Conditioners",
+    "badge": "Showroom Deal",
+    "isDarkStage": false,
+    "isDeal": true,
+    "image": "./images/products/windfree-ai-ac.webp",
+    "gallery": [
+      "./images/products/windfree-ai-ac.webp",
+      "./images/products/windfree-ai-ac-detail.webp"
+    ],
+    "summary": "23,000 Micro-Holes Gentle Cooling, AI Auto Cooling & PM 1.0 Filter.",
+    "price": 43990,
+    "mrp": 56990,
+    "variants": [
+      { "label": "1.5 Ton · 5-Star Inverter", "price": 43990, "mrp": 56990 },
+      { "label": "2.0 Ton · 5-Star Inverter", "price": 54990, "mrp": 68990 }
+    ],
+    "specs": {
+      "display": "5-Star ISEER · 23,000 Micro-Hole WindFree Cooling",
+      "processor": "AI Auto Cooling + 5-Step Convertible Mode",
+      "feature": "Freeze Wash Self-Clean · Copper Anti-Bacterial Filter",
+      "warranty": "1 Yr Comprehensive + 10 Yr Compressor Warranty",
+      "box": "Indoor Unit, Outdoor Condenser, Copper Kit, Smart Remote"
+    }
+  },
+  {
+    "id": "smart-ai-microwave",
+    "name": "Smart AI Convection Microwave 32L",
+    "category": "Kitchen",
+    "badge": "Bespoke Kitchen",
+    "isDarkStage": false,
+    "isDeal": false,
+    "image": "./images/products/smart-ai-microwave.webp",
+    "gallery": [
+      "./images/products/smart-ai-microwave.webp",
+      "./images/products/smart-ai-microwave-detail.webp"
+    ],
+    "summary": "SlimFry Oil-Free Air Fry, HotBlast Faster Cooking & Ceramic Enamel Cavity.",
+    "price": 21490,
+    "mrp": 27990,
+    "variants": [
+      { "label": "32 L · Bespoke Mirror Black", "price": 21490, "mrp": 27990 }
+    ],
+    "specs": {
+      "display": "32 L Convection · White LED Minimal Touch Control",
+      "processor": "HotBlast Air Circulation + Wi-Fi SmartThings Cooking",
+      "feature": "SlimFry Technology · Curd & Tandoor Mode · 10-Yr Cavity",
+      "warranty": "1 Yr Product + 10 Yr Ceramic Cavity Warranty",
+      "box": "32L Microwave, Crusty Plate, High/Low Wire Rack, Multi-Spit"
+    }
+  }
+]

@@ -3,12 +3,15 @@
     "id": "galaxy-s26-ultra",
     "name": "Galaxy S26 Ultra",
     "category": "Smartphones",
-    "badge": "New Launch",
-    "badgeClass": "badge-new",
+    "badge": "Flagship 2026",
     "isDarkStage": true,
     "isDeal": true,
-    "artType": "s26-ultra",
-    "summary": "Titanium Craftsmanship, Galaxy AI, 200MP Quad Telephoto & Built-in S Pen.",
+    "image": "./images/products/galaxy-s26-ultra.webp",
+    "gallery": [
+      "./images/products/galaxy-s26-ultra.webp",
+      "./images/products/galaxy-s26-ultra-detail.webp"
+    ],
+    "summary": "Titanium craftsmanship, Galaxy AI, 200MP Quad Telephoto & built-in S Pen.",
     "price": 129999,
     "mrp": 139999,
     "variants": [
@@ -28,11 +31,14 @@
     "id": "galaxy-z-fold7",
     "name": "Galaxy Z Fold7",
     "category": "Smartphones",
-    "badge": "AI Series",
-    "badgeClass": "badge-ai",
+    "badge": "Galaxy AI",
     "isDarkStage": true,
     "isDeal": false,
-    "artType": "z-fold7",
+    "image": "./images/products/galaxy-z-fold7.webp",
+    "gallery": [
+      "./images/products/galaxy-z-fold7.webp",
+      "./images/products/galaxy-z-fold7-detail.webp"
+    ],
     "summary": "Ultra-thin Armor Aluminum foldable with 7.6\" Canvas Display & Galaxy AI.",
     "price": 164999,
     "mrp": 174999,
@@ -49,14 +55,44 @@
     }
   },
   {
+    "id": "galaxy-z-flip7",
+    "name": "Galaxy Z Flip7",
+    "category": "Smartphones",
+    "badge": "New Arrival",
+    "isDarkStage": false,
+    "isDeal": true,
+    "image": "./images/products/galaxy-z-flip7.webp",
+    "gallery": [
+      "./images/products/galaxy-z-flip7.webp",
+      "./images/products/galaxy-z-flip7-detail.webp"
+    ],
+    "summary": "Pocketable FlexWindow foldable with 50MP AI FlexCam & all-day battery.",
+    "price": 109999,
+    "mrp": 119999,
+    "variants": [
+      { "label": "256 GB · Silver Shadow", "price": 109999, "mrp": 119999 },
+      { "label": "512 GB · Blue Mist", "price": 119999, "mrp": 129999 }
+    ],
+    "specs": {
+      "display": "6.7\" FHD+ Dynamic AMOLED 2X + 3.4\" FlexWindow",
+      "processor": "Snapdragon Flagship Octa-Core · 12GB RAM",
+      "feature": "50MP FlexCam Auto Zoom · IP48 Armor Aluminum",
+      "warranty": "1 Year Official Samsung India Warranty",
+      "box": "Galaxy Z Flip7, USB-C Cable, Ejection Pin"
+    }
+  },
+  {
     "id": "galaxy-a56-5g",
     "name": "Galaxy A56 5G",
     "category": "Smartphones",
     "badge": "Bestseller",
-    "badgeClass": "badge-best",
     "isDarkStage": false,
     "isDeal": true,
-    "artType": "a56-5g",
+    "image": "./images/products/galaxy-a56-5g.webp",
+    "gallery": [
+      "./images/products/galaxy-a56-5g.webp",
+      "./images/products/galaxy-a56-5g-detail.webp"
+    ],
     "summary": "50MP OIS Nightography, IP67 Water Resistance & 6 Years OS Upgrades.",
     "price": 38999,
     "mrp": 42999,
@@ -75,12 +111,15 @@
   {
     "id": "neo-qled-8k-qn990f",
     "name": "Neo QLED 8K QN990F",
-    "category": "TV & Audio",
-    "badge": "Flagship",
-    "badgeClass": "badge-ai",
+    "category": "Television",
+    "badge": "8K Flagship",
     "isDarkStage": true,
     "isDeal": false,
-    "artType": "neo-qled-8k",
+    "image": "./images/products/neo-qled-8k-qn990f.webp",
+    "gallery": [
+      "./images/products/neo-qled-8k-qn990f.webp",
+      "./images/products/neo-qled-8k-qn990f-detail.webp"
+    ],
     "summary": "Infinity Air Design, NQ8 AI Gen3 Processor & 8K AI Upscaling Pro.",
     "price": 449990,
     "mrp": 499990,
@@ -99,12 +138,15 @@
   {
     "id": "oled-s95f-65",
     "name": "OLED S95F 4K Smart TV",
-    "category": "TV & Audio",
+    "category": "Television",
     "badge": "Showroom Deal",
-    "badgeClass": "badge-deal",
     "isDarkStage": true,
     "isDeal": true,
-    "artType": "oled-s95f",
+    "image": "./images/products/oled-s95f-65.webp",
+    "gallery": [
+      "./images/products/oled-s95f-65.webp",
+      "./images/products/oled-s95f-65-detail.webp"
+    ],
     "summary": "OLED Glare-Free panel, Pantone Validated Color & 165Hz Gaming Motion.",
     "price": 234990,
     "mrp": 279990,
@@ -124,12 +166,15 @@
   {
     "id": "hw-q990d-soundbar",
     "name": "HW-Q990D Q-Series Soundbar",
-    "category": "TV & Audio",
-    "badge": "Bestseller",
-    "badgeClass": "badge-best",
+    "category": "Audio",
+    "badge": "Dolby Atmos",
     "isDarkStage": true,
     "isDeal": true,
-    "artType": "q990d-soundbar",
+    "image": "./images/products/hw-q990d-soundbar.webp",
+    "gallery": [
+      "./images/products/hw-q990d-soundbar.webp",
+      "./images/products/hw-q990d-soundbar-detail.webp"
+    ],
     "summary": "11.1.4ch Wireless True Dolby Atmos, Rear Speakers & Q-Symphony.",
     "price": 89990,
     "mrp": 119990,
@@ -147,12 +192,15 @@
   {
     "id": "galaxy-buds3-pro",
     "name": "Galaxy Buds3 Pro",
-    "category": "TV & Audio",
-    "badge": "New Launch",
-    "badgeClass": "badge-new",
+    "category": "Audio",
+    "badge": "Hi-Fi ANC",
     "isDarkStage": true,
     "isDeal": false,
-    "artType": "buds3-pro",
+    "image": "./images/products/galaxy-buds3-pro.webp",
+    "gallery": [
+      "./images/products/galaxy-buds3-pro.webp",
+      "./images/products/galaxy-buds3-pro-detail.webp"
+    ],
     "summary": "2-Way Planar Tweeter Hi-Fi Audio, Blade Lights & Adaptive Galaxy AI ANC.",
     "price": 19999,
     "mrp": 24999,
@@ -169,14 +217,44 @@
     }
   },
   {
-    "id": "bespoke-family-hub",
-    "name": "Bespoke AI Family Hub 3.0",
-    "category": "Home Appliances",
-    "badge": "AI Series",
-    "badgeClass": "badge-ai",
+    "id": "galaxy-watch-ultra",
+    "name": "Galaxy Watch Ultra",
+    "category": "Wearables",
+    "badge": "Titanium",
     "isDarkStage": false,
     "isDeal": false,
-    "artType": "family-hub",
+    "image": "./images/products/galaxy-watch-ultra.webp",
+    "gallery": [
+      "./images/products/galaxy-watch-ultra.webp",
+      "./images/products/galaxy-watch-ultra-detail.webp"
+    ],
+    "summary": "Grade 4 Titanium 47mm cushion design, Dual-Frequency GPS & 10ATM rugged durability.",
+    "price": 59999,
+    "mrp": 64999,
+    "variants": [
+      { "label": "47 mm LTE · Titanium Gray / Orange", "price": 59999, "mrp": 64999 },
+      { "label": "47 mm LTE · Titanium White", "price": 59999, "mrp": 64999 }
+    ],
+    "specs": {
+      "display": "1.5\" Sapphire Crystal Super AMOLED (3000 nits)",
+      "processor": "3nm Exynos W1000 5-Core · Galaxy AI Energy Score",
+      "feature": "10ATM / IP68 / MIL-STD-810H · 100-Hr Power Saving",
+      "warranty": "1 Year Official Samsung India Warranty",
+      "box": "Galaxy Watch Ultra, Marine Band, Fast Wireless Charger"
+    }
+  },
+  {
+    "id": "bespoke-family-hub",
+    "name": "Bespoke AI Family Hub 3.0",
+    "category": "Refrigerators",
+    "badge": "Bespoke AI",
+    "isDarkStage": false,
+    "isDeal": false,
+    "image": "./images/products/bespoke-family-hub.webp",
+    "gallery": [
+      "./images/products/bespoke-family-hub.webp",
+      "./images/products/bespoke-family-hub-detail.webp"
+    ],
     "summary": "653L 4-Door French Door with 21.5\" Smart Screen, AI Vision Inside & Dual Ice.",
     "price": 219990,
     "mrp": 259000,
@@ -194,12 +272,15 @@
   {
     "id": "bespoke-side-by-side",
     "name": "Bespoke Side-by-Side 653L",
-    "category": "Home Appliances",
+    "category": "Refrigerators",
     "badge": "Showroom Deal",
-    "badgeClass": "badge-deal",
     "isDarkStage": false,
     "isDeal": true,
-    "artType": "side-by-side",
+    "image": "./images/products/bespoke-side-by-side.webp",
+    "gallery": [
+      "./images/products/bespoke-side-by-side.webp",
+      "./images/products/bespoke-side-by-side-detail.webp"
+    ],
     "summary": "SpaceMax Technology, Convertible 5-in-1 Modes & Twin Cooling Plus.",
     "price": 104990,
     "mrp": 129000,
@@ -217,12 +298,15 @@
   {
     "id": "ai-ecobubble-12kg",
     "name": "Bespoke AI EcoBubble 12 kg",
-    "category": "Home Appliances",
-    "badge": "Bestseller",
-    "badgeClass": "badge-best",
+    "category": "Washing Machines",
+    "badge": "AI Wash",
     "isDarkStage": false,
     "isDeal": false,
-    "artType": "ecobubble-washer",
+    "image": "./images/products/ai-ecobubble-12kg.webp",
+    "gallery": [
+      "./images/products/ai-ecobubble-12kg.webp",
+      "./images/products/ai-ecobubble-12kg-detail.webp"
+    ],
     "summary": "AI Wash 5-Sensor Detection, AI Control Dial & Super Speed 39-Min Wash.",
     "price": 49990,
     "mrp": 59990,
@@ -241,12 +325,15 @@
   {
     "id": "windfree-ai-ac",
     "name": "WindFree 1.5 Ton 5-Star AI AC",
-    "category": "Home Appliances",
+    "category": "Air Conditioners",
     "badge": "Showroom Deal",
-    "badgeClass": "badge-deal",
     "isDarkStage": false,
     "isDeal": true,
-    "artType": "windfree-ac",
+    "image": "./images/products/windfree-ai-ac.webp",
+    "gallery": [
+      "./images/products/windfree-ai-ac.webp",
+      "./images/products/windfree-ai-ac-detail.webp"
+    ],
     "summary": "23,000 Micro-Holes Gentle Cooling, AI Auto Cooling & PM 1.0 Filter.",
     "price": 43990,
     "mrp": 56990,
@@ -265,12 +352,15 @@
   {
     "id": "smart-ai-microwave",
     "name": "Smart AI Convection Microwave 32L",
-    "category": "Home Appliances",
-    "badge": "Hot Deal",
-    "badgeClass": "badge-deal",
+    "category": "Kitchen",
+    "badge": "Bespoke Kitchen",
     "isDarkStage": false,
     "isDeal": false,
-    "artType": "ai-microwave",
+    "image": "./images/products/smart-ai-microwave.webp",
+    "gallery": [
+      "./images/products/smart-ai-microwave.webp",
+      "./images/products/smart-ai-microwave-detail.webp"
+    ],
     "summary": "SlimFry Oil-Free Air Fry, HotBlast Faster Cooking & Ceramic Enamel Cavity.",
     "price": 21490,
     "mrp": 27990,

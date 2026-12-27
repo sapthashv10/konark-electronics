@@ -26,13 +26,12 @@ test.after(async () => {
   await new Promise((resolve) => server.close(resolve));
 });
 
-test('GET / serves Konark Electronics index.html', async () => {
+test('GET / serves Konark Electronics React/Vite index.html', async () => {
   const res = await fetch(`${baseUrl}/`);
   assert.equal(res.status, 200);
   assert.match(res.headers.get('content-type'), /text\/html/);
   const html = await res.text();
   assert.ok(html.includes('Konark Electronics'));
-  assert.ok(html.includes('Uradi Ravinder'));
 });
 
 test('GET /api/health returns healthy catalog count', async () => {
@@ -40,31 +39,40 @@ test('GET /api/health returns healthy catalog count', async () => {
   assert.equal(res.status, 200);
   const body = await res.json();
   assert.equal(body.ok, true);
-  assert.equal(body.productCount, 12);
+  assert.equal(body.productCount, 14);
+});
+
+test('GET /api/showroom returns official dealership and Kapra contact details', async () => {
+  const res = await fetch(`${baseUrl}/api/showroom`);
+  assert.equal(res.status, 200);
+  const body = await res.json();
+  assert.equal(body.ok, true);
+  assert.equal(body.showroom.managingDirector, 'Uradi Ravinder');
+  assert.equal(body.showroom.primaryMobile, '+91 93471 67456');
 });
 
 test('GET /api/products filters by category, deals, query, and id', async () => {
   const allRes = await fetch(`${baseUrl}/api/products`);
   const allJson = await allRes.json();
-  assert.equal(allJson.count, 12);
+  assert.equal(allJson.count, 14);
 
   const phonesRes = await fetch(`${baseUrl}/api/products?category=Smartphones`);
   const phonesJson = await phonesRes.json();
-  assert.equal(phonesJson.count, 3);
+  assert.equal(phonesJson.count, 4);
 
   const dealsRes = await fetch(`${baseUrl}/api/products?deals=true`);
   const dealsJson = await dealsRes.json();
-  assert.equal(dealsJson.count, 6);
+  assert.equal(dealsJson.count, 7);
 
   const qRes = await fetch(`${baseUrl}/api/products?q=QLED`);
   const qJson = await qRes.json();
   assert.equal(qJson.count, 1);
   assert.equal(qJson.products[0].id, 'neo-qled-8k-qn990f');
 
-  const singleRes = await fetch(`${baseUrl}/api/products/galaxy-s26-ultra`);
+  const singleRes = await fetch(`${baseUrl}/api/products/galaxy-watch-ultra`);
   assert.equal(singleRes.status, 200);
   const singleJson = await singleRes.json();
-  assert.equal(singleJson.product.name, 'Galaxy S26 Ultra');
+  assert.equal(singleJson.product.name, 'Galaxy Watch Ultra');
 
   const missingRes = await fetch(`${baseUrl}/api/products/unknown-model`);
   assert.equal(missingRes.status, 404);
@@ -139,9 +147,8 @@ test('POST /api/orders calculates authoritative INR subtotal and WhatsApp quote'
 });
 
 test('Static server blocks sensitive internal files and traversal', async () => {
-  const blockedServerJs = await fetch(`${baseUrl}/server.js`);
-  assert.equal(blockedServerJs.status, 403);
-
-  const blockedPkg = await fetch(`${baseUrl}/package.json`);
-  assert.equal(blockedPkg.status, 403);
+  for (const blocked of ['/server.js', '/package.json', '/src/App.jsx']) {
+    const res = await fetch(`${baseUrl}${blocked}`);
+    assert.equal(res.status, 403, `${blocked} must be blocked`);
+  }
 });

@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-27",
-  "showroom": "Konark Electronics — Samsung Plaza, Kapra",
+  "showroom": "Konark Electronics — Samsung Digital Plaza, Kapra",
   "deals": [
     {
       "id": "galaxy-s26-ultra",
@@ -8,7 +8,15 @@
       "price": 129999,
       "mrp": 139999,
       "savings": 10000,
-      "badge": "New Launch"
+      "badge": "Flagship 2026"
+    },
+    {
+      "id": "galaxy-z-flip7",
+      "name": "Galaxy Z Flip7",
+      "price": 109999,
+      "mrp": 119999,
+      "savings": 10000,
+      "badge": "New Arrival"
     },
     {
       "id": "galaxy-a56-5g",
@@ -32,7 +40,7 @@
       "price": 89990,
       "mrp": 119990,
       "savings": 30000,
-      "badge": "Bestseller"
+      "badge": "Dolby Atmos"
     },
     {
       "id": "bespoke-side-by-side",

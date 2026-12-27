@@ -9,6 +9,9 @@ const inquiriesHandler = require('./api/inquiries');
 const ordersHandler = require('./api/orders');
 const { ROOT_DIR, sendJson } = require('./api/catalog-store');
 
+const DIST_DIR = path.join(ROOT_DIR, 'dist');
+const PUBLIC_DIR = path.join(ROOT_DIR, 'public');
+
 const PORT = Number(process.env.PORT) || 3000;
 const HOST = process.env.HOST || '127.0.0.1';
 
@@ -30,6 +33,7 @@ const BLOCKED_STATIC_PATHS = new Set([
   '/server.js',
   '/package.json',
   '/package-lock.json',
+  '/vite.config.mjs',
   '/api/catalog-store.js',
   '/api/health.js',
   '/api/products.js',
@@ -37,6 +41,24 @@ const BLOCKED_STATIC_PATHS = new Set([
   '/api/inquiries.js',
   '/api/orders.js'
 ]);
+
+function resolveStaticAsset(targetRel) {
+  const staticBases = [];
+  if (fs.existsSync(DIST_DIR)) staticBases.push(DIST_DIR);
+  if (fs.existsSync(PUBLIC_DIR)) staticBases.push(PUBLIC_DIR);
+  staticBases.push(ROOT_DIR);
+
+  for (const baseDir of staticBases) {
+    const resolved = path.resolve(baseDir, '.' + targetRel);
+    if (resolved !== baseDir && !resolved.startsWith(baseDir + path.sep)) {
+      return { forbidden: true };
+    }
+    if (fs.existsSync(resolved) && fs.statSync(resolved).isFile()) {
+      return { filePath: resolved };
+    }
+  }
+  return { notFound: true };
+}
 
 function serveStaticFile(req, res, pathname) {
   let targetRel = pathname === '/' ? '/index.html' : pathname;
@@ -50,24 +72,25 @@ function serveStaticFile(req, res, pathname) {
     BLOCKED_STATIC_PATHS.has(targetRel) ||
     targetRel.startsWith('/data/') ||
     targetRel.startsWith('/tests/') ||
+    targetRel.startsWith('/src/') ||
+    targetRel.startsWith('/node_modules/') ||
     targetRel.startsWith('/.git')
   ) {
     return sendJson(res, 403, { ok: false, error: 'Forbidden' });
   }
 
-  const resolved = path.resolve(ROOT_DIR, '.' + targetRel);
-  if (resolved !== ROOT_DIR && !resolved.startsWith(ROOT_DIR + path.sep)) {
+  const lookup = resolveStaticAsset(targetRel);
+  if (lookup.forbidden) {
     return sendJson(res, 403, { ok: false, error: 'Access denied' });
   }
-
-  if (!fs.existsSync(resolved) || fs.statSync(resolved).isDirectory()) {
+  if (!lookup.filePath) {
     return sendJson(res, 404, { ok: false, error: 'Resource not found' });
   }
 
-  const ext = path.extname(resolved).toLowerCase();
+  const ext = path.extname(lookup.filePath).toLowerCase();
   res.statusCode = 200;
   res.setHeader('Content-Type', MIME_TYPES[ext] || 'application/octet-stream');
-  fs.createReadStream(resolved).pipe(res);
+  fs.createReadStream(lookup.filePath).pipe(res);
 }
 
 function createAppServer() {

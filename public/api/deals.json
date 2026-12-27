@@ -1,0 +1,62 @@
+{
+  "updatedAt": "2026-12-27",
+  "showroom": "Konark Electronics — Samsung Digital Plaza, Kapra",
+  "deals": [
+    {
+      "id": "galaxy-s26-ultra",
+      "name": "Galaxy S26 Ultra",
+      "price": 129999,
+      "mrp": 139999,
+      "savings": 10000,
+      "badge": "Flagship 2026"
+    },
+    {
+      "id": "galaxy-z-flip7",
+      "name": "Galaxy Z Flip7",
+      "price": 109999,
+      "mrp": 119999,
+      "savings": 10000,
+      "badge": "New Arrival"
+    },
+    {
+      "id": "galaxy-a56-5g",
+      "name": "Galaxy A56 5G",
+      "price": 38999,
+      "mrp": 42999,
+      "savings": 4000,
+      "badge": "Bestseller"
+    },
+    {
+      "id": "oled-s95f-65",
+      "name": "OLED S95F 4K Smart TV",
+      "price": 234990,
+      "mrp": 279990,
+      "savings": 45000,
+      "badge": "Showroom Deal"
+    },
+    {
+      "id": "hw-q990d-soundbar",
+      "name": "HW-Q990D Q-Series Soundbar",
+      "price": 89990,
+      "mrp": 119990,
+      "savings": 30000,
+      "badge": "Dolby Atmos"
+    },
+    {
+      "id": "bespoke-side-by-side",
+      "name": "Bespoke Side-by-Side 653L",
+      "price": 104990,
+      "mrp": 129000,
+      "savings": 24010,
+      "badge": "Showroom Deal"
+    },
+    {
+      "id": "windfree-ai-ac",
+      "name": "WindFree 1.5 Ton 5-Star AI AC",
+      "price": 43990,
+      "mrp": 56990,
+      "savings": 13000,
+      "badge": "Showroom Deal"
+    }
+  ]
+}

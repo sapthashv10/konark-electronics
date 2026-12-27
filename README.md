@@ -1,42 +1,37 @@
-# Konark Electronics — Official Authorised Samsung Dealer (Kapra, Hyderabad)
+# Konark Electronics — Samsung Digital Plaza (Kapra, Hyderabad)
 
-Official showcase & e-commerce web application with real-life Samsung product photography, REST API endpoints, WhatsApp checkout integration, and GitHub Pages deployment support.
+Official digital showroom & e-commerce web application built with **React 19, Vite, Tailwind CSS, Framer Motion, and Lucide Icons**, paired with a zero-dependency Node.js REST API and automated GitHub Pages deployment.
 
-## Showroom Details
-- **Brand:** Konark Electronics (`Authorised Dealer for SAMSUNG ELECTRONICS INDIA PVT LTD`)
+## Business & Showroom Information
+- **Business Name:** Konark Electronics
+- **Authorization:** Authorised Dealer for SAMSUNG ELECTRONICS INDIA PVT LTD
 - **Managing Director:** Uradi Ravinder
+- **Address:** H NO: 244, beside Pai Electronics, Nagram X Roads, Kapra, Medchal-Malkajgiri, Telangana – 500083
 - **Primary Mobile / WhatsApp:** `+91 93471 67456`
-- **Store Contact Numbers:** `8885297666`, `8885371666`, `8885327666`
+- **Store Contacts:** `8885297666`, `8885371666`, `8885327666`
 - **Email:** `samsungplaza@konarkelectronics.com`
-- **Address:** `H NO: 244, beside Pai Electronics, Nagram X Roads, Kapra, Medchal-Malkajgiri, Telangana - 500083`
+- **Opening Hours:** `10:00 AM – 9:30 PM, Daily`
 - **Google Maps:** https://share.google/8P5DQXv6u2s71U0ie
 
-## Quick Start (Full Dynamic API + Website)
-Requires **Node.js 18+** (zero external npm packages needed):
-
+## Development & Production Scripts
 ```bash
+# Install dependencies
+npm install
+
+# Run Vite dev server (proxies /api/* to Node server on port 3000)
+npm run dev
+
+# Build optimized static production bundle into dist/
+npm run build
+
+# Start production Node.js HTTP + REST API server serving dist/
 npm start
-```
-Then open `http://127.0.0.1:3000`.
 
-## Run Automated API & Security Tests
-```bash
+# Run automated REST API & security test suite
 npm test
 ```
 
-## REST API Endpoints
-### Dynamic Node / Serverless API (`server.js` & `api/*.js`)
-- `GET /api/health` — Service health check and catalog count
-- `GET /api/products` — All 12 flagship Samsung products (supports `?category=`, `?deals=true`, `?q=`)
-- `GET /api/products/:id` — Single product details and variants
-- `GET /api/showroom` — Official dealership and Kapra showroom metadata
-- `GET /api/inquiries` & `POST /api/inquiries` — Showroom callback & live demo booking with reference ID
-- `GET /api/orders` & `POST /api/orders` — Server-verified INR cart pricing, EMI estimate & WhatsApp quote URL
-
-### Static JSON API (works directly on GitHub Pages)
-- `GET /api/products.json`
-- `GET /api/deals.json`
-- `GET /api/showroom.json`
-
-## Publishing to GitHub Pages
-A ready-to-run workflow is included at `.github/workflows/deploy-pages.yml`. Once pushed to the `main` branch of a GitHub repository with **Settings → Pages → Source: GitHub Actions** enabled, GitHub automatically publishes `index.html` and the static JSON endpoints (`/api/*.json`).
+## Live REST API & GitHub Pages
+- **Dynamic Endpoints:** `GET /api/health`, `GET /api/products`, `GET /api/products/:id`, `GET /api/showroom`, `GET/POST /api/inquiries`, `GET/POST /api/orders`
+- **Static JSON Endpoints (GitHub Pages):** `./api/products.json`, `./api/deals.json`, `./api/showroom.json`
+- **GitHub Actions CI/CD:** `.github/workflows/deploy-pages.yml` builds `dist/` via `npm ci && npm run build` and deploys directly to GitHub Pages.

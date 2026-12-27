@@ -21,12 +21,17 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Prepare static site & JSON API bundle
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: Install dependencies and build production bundle
         run: |
-          mkdir -p _site/api
-          cp index.html _site/
-          cp .nojekyll _site/
-          cp api/products.json api/deals.json api/showroom.json _site/api/
+          npm ci
+          npm run build
+          cp .nojekyll dist/.nojekyll
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
@@ -34,7 +39,7 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: "_site"
+          path: "dist"
 
   deploy:
     environment:
