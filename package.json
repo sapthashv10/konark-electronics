@@ -1,0 +1,15 @@
+{
+  "name": "konark-electronics-showroom",
+  "version": "1.0.0",
+  "description": "Konark Electronics — Official Authorised Samsung Dealer (Kapra, Hyderabad) e-commerce website and zero-dependency REST API.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/api.test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "Konark Electronics (Managing Director: Uradi Ravinder)",
+  "license": "UNLICENSED"
+}
